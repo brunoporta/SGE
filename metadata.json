@@ -1,0 +1,6 @@
+{
+  "name": "SGE",
+  "description": "Sistema de Gestão de Escritório (SGE) nativo Android com acesso SSH/SFTP a clientes, histórico e agenda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
